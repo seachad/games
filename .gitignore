@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+public/
+
+.dev.vars
+.env
+.env.*
+*.log
+# Documentación local; referencia versionada en Cocina.
+docs/

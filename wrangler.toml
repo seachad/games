@@ -1,0 +1,7 @@
+name = "games"
+compatibility_date = "2025-09-01"
+workers_dev = true
+routes = [{ pattern = "games.pecomac.com", custom_domain = true }]
+
+[assets]
+directory = "./public"
